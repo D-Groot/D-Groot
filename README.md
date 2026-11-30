@@ -1,6 +1,6 @@
 <!-- HERO -->
 <div align="center">
-  <img src="./shiva-animated img.svg" width="225" alt="Vemula Shiva Kumar" />
+  <img src="./shiva animated img.svg" width="225" alt="Vemula Shiva Kumar" />
 
   <h1>Vemula Shiva Kumar</h1>
 
